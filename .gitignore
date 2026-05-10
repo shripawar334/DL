@@ -1,0 +1,5 @@
+# Virtual documents folder - do not push to git
+.virtual_documents/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
